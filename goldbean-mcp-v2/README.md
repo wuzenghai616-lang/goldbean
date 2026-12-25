@@ -1,5 +1,7 @@
 # GoldBean MCP Server v2 — Stateless & Edge-Ready
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-wuzenghai616-lang-goldbean-0eb123e8/badge.svg)](https://www.tensorblock.co/mcp/servers/github-wuzenghai616-lang-goldbean-0eb123e8)
+
 The first **stateless MCP server** for Chinese AI APIs. 48 tools across OCR, NLP, Vision, Speech, Translation, Face, Body, LLM (ERNIE/DeepSeek), and more — with zero handshake, zero session management, and zero SDK dependency.
 
 **MCP Protocol**: `2026-07-28` (v2)  
